@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Hand Malta &amp; Gozo | Buy &amp; Sell — Trader Pass</title>
+<meta name="description" content="Malta and Gozo's second-hand buying and selling community. 26,000+ members. Private sellers post free; businesses join with a Trader Pass.">
+<style>
+  :root{
+    --cream:#fdf6e9;
+    --teal:#0b5563;
+    --teal-dark:#083f49;
+    --red:#c1272d;
+    --amber:#f2a007;
+    --ink:#22303a;
+    --muted:#5a6a72;
+    --card:#fffdf7;
+    --line:#eadfc8;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 56px}
+  header{
+    text-align:center;
+    padding:56px 20px 40px;
+    background:
+      radial-gradient(ellipse 420px 180px at 0% 0%, rgba(11,85,99,.18), transparent 70%),
+      radial-gradient(ellipse 420px 180px at 100% 0%, rgba(193,39,45,.16), transparent 70%);
+  }
+  .kicker{
+    display:inline-block;
+    background:var(--teal);
+    color:#fff;
+    font-weight:700;
+    font-size:.85rem;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    padding:6px 14px;
+    border-radius:999px;
+  }
+  h1{
+    margin:18px 0 6px;
+    font-size:clamp(2rem,6vw,3.2rem);
+    line-height:1.12;
+    color:var(--teal-dark);
+  }
+  h1 .accent{color:var(--red)}
+  h1 .amp{color:var(--amber)}
+  .tagline{
+    display:inline-block;
+    margin-top:10px;
+    background:var(--teal);
+    color:#fff;
+    font-size:clamp(1.4rem,4.5vw,2.1rem);
+    font-weight:800;
+    padding:8px 26px;
+    border-radius:18px;
+  }
+  .tagline .amp{color:var(--amber)}
+  .lede{
+    max-width:640px;
+    margin:22px auto 0;
+    font-size:1.12rem;
+    color:var(--muted);
+  }
+  .lede strong{color:var(--ink)}
+  .cta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+    margin-top:28px;
+  }
+  .btn{
+    display:inline-block;
+    text-decoration:none;
+    font-weight:700;
+    font-size:1.05rem;
+    padding:14px 28px;
+    border-radius:999px;
+    border:2px solid var(--teal);
+  }
+  .btn-primary{background:var(--red);border-color:var(--red);color:#fff}
+  .btn-primary:hover{background:#a51f24;border-color:#a51f24}
+  .btn-ghost{background:transparent;color:var(--teal)}
+  .btn-ghost:hover{background:rgba(11,85,99,.08)}
+  section{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:30px 32px;
+    margin-top:26px;
+    box-shadow:0 2px 10px rgba(34,48,58,.05);
+  }
+  h2{
+    margin:0 0 12px;
+    font-size:1.55rem;
+    color:var(--teal-dark);
+  }
+  h2 .accent{color:var(--red)}
+  p{margin:0 0 14px}
+  .muted{color:var(--muted)}
+  ul{margin:0 0 14px;padding-left:22px}
+  li{margin-bottom:8px}
+  .price-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+    margin:22px 0 8px;
+  }
+  @media (max-width:620px){
+    .price-grid{grid-template-columns:1fr}
+    section{padding:24px 20px}
+  }
+  .price-card{
+    border:2px solid var(--line);
+    border-radius:16px;
+    padding:22px;
+    text-align:center;
+    background:#fff;
+  }
+  .price-card.featured{border-color:var(--teal)}
+  .price-card .plan{
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.06em;
+    font-size:.85rem;
+    color:var(--muted);
+  }
+  .price-card .amount{
+    font-size:2.4rem;
+    font-weight:800;
+    color:var(--teal-dark);
+    margin:6px 0 2px;
+  }
+  .price-card .per{color:var(--muted);margin-bottom:16px}
+  .price-card .btn{width:100%;text-align:center}
+  .badge{
+    display:inline-block;
+    background:var(--amber);
+    color:#3a2a00;
+    font-size:.78rem;
+    font-weight:800;
+    padding:3px 10px;
+    border-radius:999px;
+    margin-bottom:10px;
+    text-transform:uppercase;
+    letter-spacing:.05em;
+  }
+  .rules li::marker{color:var(--red);font-weight:700}
+  footer{
+    text-align:center;
+    color:var(--muted);
+    font-size:.95rem;
+    margin-top:36px;
+  }
+  footer a{color:var(--teal)}
+</style>
+</head>
+<body>
+
+<header>
+  <span class="kicker">26,000+ members &middot; Malta &amp; Gozo</span>
+  <h1>Second Hand <span class="accent">Malta</span> <span class="amp">&amp;</span> <span class="accent">Gozo</span></h1>
+  <div class="tagline">Buy <span class="amp">&amp;</span> Sell</div>
+  <p class="lede">Malta and Gozo&rsquo;s community for buying and selling second-hand items.
+  <strong>Private sellers post free</strong> &mdash; businesses and regular traders join with a Trader Pass.</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://facebook.com/groups/444388942403057/">Join the Facebook group</a>
+    <a class="btn btn-ghost" href="#trader-pass">Trader Pass for businesses</a>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section id="trader-pass">
+    <h2>Trader <span class="accent">Pass</span></h2>
+    <p>If you sell in the group as a business or post commercially on a regular basis &mdash;
+    cars, furniture, electronics, clearance, repairs, delivery &mdash; you need an active
+    Trader Pass before posting. It keeps the group fair for private sellers and stops the
+    feed being flooded with repeat business posts.</p>
+    <ul>
+      <li>Up to <strong>3 commercial posts per week</strong> in the group</li>
+      <li>Listed in our pinned <strong>Trusted Local Traders</strong> directory, so members
+      know they are buying from an approved local business</li>
+      <li>Prices <strong>include VAT</strong>, renew automatically, and you can
+      <strong>cancel anytime</strong></li>
+      <li>Commercial posting is subject to the group rules and admin approval</li>
+    </ul>
+
+    <div class="price-grid">
+      <div class="price-card">
+        <div class="plan">Monthly</div>
+        <div class="amount">&euro;18</div>
+        <div class="per">per month, VAT included</div>
+        <a class="btn btn-ghost" href="https://buy.stripe.com/fZuaEYc7323m3JN6cadwc00">Get the monthly pass</a>
+      </div>
+      <div class="price-card featured">
+        <span class="badge">Best value</span>
+        <div class="plan">Quarterly</div>
+        <div class="amount">&euro;45</div>
+        <div class="per">every 3 months, VAT included</div>
+        <a class="btn btn-primary" href="https://buy.stripe.com/3cIeVec73dM4dkn2ZYdwc01">Get the quarterly pass</a>
+      </div>
+    </div>
+    <p class="muted">Checkout securely with Stripe. You will be asked for your business name
+    and your Facebook Page or profile link, so we can add you to the directory.
+    Payment is handled by Stripe &mdash; never send card details by message.</p>
+  </section>
+
+  <section>
+    <h2>Private sellers: <span class="accent">free, always</span></h2>
+    <p>Selling your own items costs nothing. Join the group, post your item with a clear
+    price, your locality, and real photos, and mark it <strong>SOLD</strong> when it is gone.</p>
+    <div class="cta-row" style="justify-content:flex-start;margin-top:18px">
+      <a class="btn btn-ghost" href="https://facebook.com/groups/444388942403057/">Join the group on Facebook</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Group rules, in short</h2>
+    <ul class="rules">
+      <li><strong>Price and locality required</strong> on every sales post. &ldquo;PM for price&rdquo; posts are removed.</li>
+      <li><strong>Real photos of the real item</strong> &mdash; no stock photos, no duplicates, mark items SOLD.</li>
+      <li><strong>Private sellers: 1 post per day</strong>, so everyone&rsquo;s items get seen.</li>
+      <li><strong>Businesses need a Trader Pass</strong> before posting commercially.</li>
+      <li><strong>No flooding or spam</strong> &mdash; no repeat posting, unrelated links, MLM, crypto, loan or work-from-home schemes.</li>
+      <li><strong>Be honest and be kind</strong> &mdash; describe condition honestly and honour agreed prices.</li>
+      <li><strong>Meet safely</strong> &mdash; meet in a public place where possible, check items before paying, and never send deposits to people you don&rsquo;t know.</li>
+    </ul>
+    <p class="muted">Admin is not responsible for transactions between members. Spotted a scam?
+    Report it to admin in the group.</p>
+  </section>
+
+  <footer>
+    <p><a href="https://facebook.com/groups/444388942403057/">Second Hand Malta &amp; Gozo | Buy &amp; Sell</a>
+    &middot; a community group for Malta and Gozo</p>
+  </footer>
+
+</div>
+</body>
+</html>
